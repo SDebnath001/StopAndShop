@@ -26,13 +26,14 @@ const ItemDetails = () => {
     "Dec",
   ];
   const [selectedImage, setSelectedImage] = useState("");
+  const API_URL = import.meta.env.PROD
+  ? "https://stopandshopecom.onrender.com/api"
+  : "http://localhost:5000/api";
   
   useEffect(() => {
     async function fetchProduct() {
       try {
-        const response = await axios.get(
-          `http://localhost:5000/api/products/id/${id}`
-        );
+        const response = await axios.get(`${API_URL}/products/id/${id}`);
         console.log("Fetched product:", response.data);
         setProduct(response.data);
         setSelectedImage(response.data.Images?.[0] || response.data.Image);
