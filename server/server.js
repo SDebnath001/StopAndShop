@@ -61,7 +61,7 @@ app.get("/api/products/id/:id", async (req, res) => {
 });
 
 // Serve React build
-app.use(express.static(path.join(__dirname, "client/build")));
+app.use(express.static(path.join(__dirname, "client/dist")));
 
 const reactRoutes = [
   "/", "/orders", "/contact", "/help",
@@ -72,7 +72,7 @@ const reactRoutes = [
 
 reactRoutes.forEach(route => {
   app.get(route, (req, res) => {
-    res.sendFile(path.join(__dirname, "client/build", "index.html"));
+    res.sendFile(path.join(__dirname, "client/dist", "index.html"));
   });
 });
 
