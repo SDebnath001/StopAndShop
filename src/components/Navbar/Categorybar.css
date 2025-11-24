@@ -1,0 +1,17 @@
+.categorybar {
+    text-align: center;
+    width: 90%;
+    margin: 1em auto;
+    overflow-x: auto;
+}
+
+.category-list {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    font-size: 1.2em;
+}
+
+.active {
+    text-decoration: underline;
+}

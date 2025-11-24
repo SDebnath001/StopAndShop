@@ -1,0 +1,69 @@
+.acc-container {
+    display: grid;
+    grid-template-columns: 3fr 9fr;
+    gap: 2em;
+}
+
+.acc-sidebar,
+.acc-details {
+    padding: 1.3em;
+    border: 1px solid #ebebeb;
+    border-radius: 0.6em;
+}
+
+.acc-sidebar {
+    display: flex;
+    gap: 1em;
+}
+
+.acc-img-container {
+    width: 5em;
+}
+
+.acc-img-container img {
+    width: 100%;
+    border-radius: 5em;
+    object-fit: cover;
+    border: 1px solid blue;
+}
+
+.username {
+    font-size: 2em;
+}
+
+.acc-details dt {
+    font-size: 2em;
+    margin-bottom: 0.6em;
+}
+
+.acc-details dd {
+    background-color: #f0f0f0;
+    padding: 0.8em 2em;
+    border-radius: 0.3em;
+    width: fit-content;
+    cursor: not-allowed;
+}
+
+.del-acc {
+    border: none;
+    padding: 0.7em 1.5em;
+    color: red;
+    cursor: pointer;
+}
+
+.logout {
+    background-color: black;
+    color: white;
+    padding: 0.3em 1em;
+    border: none;
+    cursor: pointer;
+    border-radius: 5em;
+    font-size: 0.6em;
+}
+
+.container-login {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    flex-wrap: wrap;
+}

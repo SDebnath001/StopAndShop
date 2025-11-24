@@ -1,0 +1,34 @@
+.container-acc {
+    max-width: 80%;
+    margin: 4em auto;
+    border: 1px solid gray;
+    border-radius: 0.3em;
+    padding: 1em 0.6em;
+}
+
+.container-acc h3 {
+    text-align: center;
+    font-size: 2em;
+    margin-top: 1em;
+    margin-bottom: 0.6em;
+}
+
+.acc-tabs {
+    display: grid;
+    grid-template-columns: 2fr 10fr;
+    gap: 2em;
+}
+
+.acc-filter {
+    padding: 1.2em;
+    border-radius: 1.4em;
+    border: 1px solid #f5f5f5;
+}
+
+.acc-filter {
+    background-color: #f7f7f7;
+}
+
+.filter-input li {
+    padding: 0.6em 0em;
+}

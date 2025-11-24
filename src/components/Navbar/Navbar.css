@@ -1,0 +1,29 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 7rem;
+    color: #000;
+}
+
+.links, .icons > div {
+    display: flex;
+    list-style: none;
+    gap: 3em;
+    font-size: large;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+i {
+    font-size: x-large;
+}
+
+.icons a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

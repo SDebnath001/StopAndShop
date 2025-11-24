@@ -1,0 +1,81 @@
+.form-bg {
+    border-radius: 1em;
+    background: linear-gradient(45deg, #ffffff, #fad8ff, #d1fff3, #cac6ff, #b8ffc7);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.login-portal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-bottom: 2em;
+}
+
+.logo {
+    width: 100%;
+    margin: auto;
+}
+
+.form-data {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 5em 2.3em;
+}
+
+.form-data div {
+    margin: 1em 0em;
+}
+
+.username-field,
+.userpass-field {
+    width: 100%;
+    border: none;
+    padding: 1em;
+    border-radius: 1em;
+    margin-top: 1em;
+}
+
+.UserPass,
+.UserName {
+    font-size: 1.6em;
+}
+
+.login-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.login-btn button {
+    border: none;
+    background-color: gold;
+    border-radius: 0.5em;
+    padding: 1em 2.5em;
+    cursor: pointer;
+    transition: 0.3s
+}
+
+.login-btn button:hover {
+    background-color: goldenrod;
+    padding: 1em 3.7em;
+}

@@ -1,0 +1,230 @@
+.heading {
+    text-align: center;
+    font-size: 2em;
+    margin: 2em auto;
+    color: gold;
+}
+
+.container-buy,
+.container-payment,
+.buy-item,
+.checkout-bill {
+    padding: 1.3em;
+    background-color: #f8f8f8;
+    display: flex;
+    justify-content: space-between;
+    max-width: 80vw;
+    margin: 2em auto;
+}
+
+.container-payment,
+.buy-item,
+.checkout-bill {
+    display: flex;
+    flex-direction: column;
+}
+
+.location .user-name {
+    font-weight: 600;
+    font-size: 1.3em;
+    margin: 0.4em 0em;
+}
+
+.location-btn {
+    background-color: #cccccc;
+    padding: 0.4em 1em;
+    border: none;
+    cursor: pointer;
+    border-radius: 0.2em;
+}
+
+.pay {
+    margin: 0.5em 0em;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.pay div {
+    font-weight: 500;
+    margin: 0.3em 0em;
+    font-size: 1em;
+}
+
+.buy-item h2 {
+    margin-bottom: 1.3em;
+}
+
+.use-method button {
+    margin-top: 2em;
+    padding: 0.7em 1.4em;
+    background-color: gold;
+    border: none;
+    border-radius: 0.6em;
+    cursor: pointer;
+}
+
+.use-method button:hover {
+    background-color: goldenrod;
+}
+
+.item-details div {
+    margin: 1.3em 0em;
+}
+
+.item-review {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+}
+
+.item-img {
+    width: 20em;
+}
+
+.item-img img {
+    width: 100%;
+}
+
+.item-name {
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.item-price {
+    margin: 0.5em 0em;
+    padding: 0.4em;
+    border: 1px solid #c9c9c9;
+    border-radius: 0.5em;
+}
+
+.item-price div {
+    margin: 0.5em 0em;
+}
+
+.item-price h5 {
+    margin-bottom: 1em;
+    font-size: 1.1em;
+}
+
+.confirm-buy-btn {
+    background-color: #06c000;
+    color: white;
+    border: none;
+    padding: 0.8em 1.6em;
+    border-radius: 0.5em;
+    cursor: pointer;
+}
+
+.confirm-buy-btn:hover {
+    background-color: #047e00;
+}
+
+.clear-checkout-btn {
+    background-color: gold;
+    border: none;
+    padding: 0.8em 1.6em;
+    border-radius: 0.5em;
+    cursor: pointer;
+}
+
+.total-price {
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+.note {
+    color: #afafaf;
+}
+
+#bill {
+    width: 40vw;
+    margin: auto;
+    border: 1px solid #bebebe;
+    border-radius: 0.2em;
+    padding: 0.7em 0.4em;
+}
+
+#bill h1 {
+    text-align: center;
+    font-style: italic;
+    color: #4e4e4e;
+}
+
+.delivery {
+    display: flex;
+    gap: 2em;
+    margin: 2em 4em;
+}
+
+.product-dt {
+    margin: 2em 4em;
+}
+
+.product-dd dd {
+    margin: 0.5em 0em;
+}
+
+.bill-delivery dt,
+.bill-seller dt,
+.product-dt dt {
+    font-size: 1.3em;
+    font-weight: 700;
+}
+
+.buy-btns {
+    display: flex;
+    gap: 3em;
+    margin-top: 1em;
+}
+
+.checkout-bill {
+    margin: 2rem auto;
+    padding: 1.5rem;
+    width: 90%;
+    max-width: 800px;
+    background: #f9f9f9;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.fade-in {
+    animation: fadeIn 0.4s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.bill-total {
+    margin: 1em 4em;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.download-bill-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-bill-btn:hover {
+    background-color: #0056b3;
+}
+
+.bill-product-details {
+    width: 80%;
+    margin: auto;
+}
