@@ -1,6 +1,8 @@
 import axios from "axios";
 
-const API_URL = "https://stopandshopecom.onrender.com/api/products";
+const API_URL = import.meta.env.PROD
+  ? "https://stopandshopecom.onrender.com/api/products"
+  : "http://localhost:5000/api/products";
 
 export const getProductsByCategory = async (category) => {
   try {
