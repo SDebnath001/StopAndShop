@@ -6,7 +6,12 @@ nav {
     color: #000;
 }
 
-.links, .icons > div {
+nav h1 {
+    margin-bottom: 0em;
+}
+
+.links,
+.icons>div {
     display: flex;
     list-style: none;
     gap: 3em;
@@ -26,4 +31,54 @@ i {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+@media (max-width: 1200px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 1rem;
+        color: #000;
+        gap: 1em;
+    }
+
+    .links li {
+        background-color: #e9e9e9;
+        padding: 0.5em 1.4em;
+        border-radius: 0.4em;
+    }
+
+    .links {
+        display: flex;
+        list-style: none;
+        gap: 0.6em;
+        font-size: large;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        padding: 1rem;
+        color: #000;
+        gap: 1em;
+    }
+
+    .links li {
+        background-color: #e9e9e9;
+        padding: 0.5em 1.4em;
+        border-radius: 0.4em;
+    }
+
+    .links {
+        display: flex;
+        list-style: none;
+        gap: 0.6em;
+        font-size: large;
+    }
 }

@@ -47,6 +47,10 @@ input {
   cursor: pointer;
 }
 
+.sidebar-options {
+  margin-top: 2em;
+}
+
 /* Product details css*/
 .product-details {
   display: flex;
@@ -101,8 +105,8 @@ input {
 }
 
 .price-chart span {
- text-decoration: line-through;
- color: red;
+  text-decoration: line-through;
+  color: red;
 }
 
 .details-left {
@@ -139,4 +143,63 @@ input {
   height: 350px;
   object-fit: contain;
   border-radius: 10px;
+}
+
+@media (max-width: 1200px) {
+  .product-area {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: fit-content;
+  }
+
+  .product-card div p {
+    font-size: 2.7em;
+  }
+
+  .product-container { 
+    max-width: 97vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .details-img img {
+    width: 30em;
+  }
+}
+
+@media (max-width: 700px) {
+  .product-area {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: fit-content;
+  }
+
+  .product-card div p {
+    font-size: 1.3em;
+  }
+
+  .sidebar {
+    display: flex;
+    gap: 0.6em;
+  }
+
+  .sidebar div {
+    margin-top: 0em;
+  }
+
+  .product-container { 
+    max-width: 97vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .details-img img {
+    width: 20em;
+  }
 }

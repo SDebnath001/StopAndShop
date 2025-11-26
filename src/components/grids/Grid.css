@@ -27,7 +27,7 @@
     flex-direction: column;
     gap: 0.4em;
     padding: 0.3em;
-    height: 100%;   
+    height: 100%;
 }
 
 .search-box {
@@ -56,7 +56,10 @@
     object-fit: cover;
 }
 
-.inner-grid-2 img, .watch-img, .apple-key, .shoe {
+.inner-grid-2 img,
+.watch-img,
+.apple-key,
+.shoe {
     border-radius: 0.5em;
     width: 100%;
     height: 100%;
@@ -66,9 +69,11 @@
 .content {
     position: relative;
 }
+
 .content img {
     transition: 0.4s;
 }
+
 .content img:hover {
     scale: 0.94;
     transition: 0.2s;
@@ -83,4 +88,50 @@
     color: #fff;
     border: none;
     cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 97vw;
+        margin: auto;
+    }
+
+    .box-grid-1,
+    .box-grid-2 {
+        display: block;
+        gap: 0em;
+    }
+
+    .box-1 {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4em;
+        padding: 0.3em;
+        height: auto;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .box-grid-1,
+    .box-grid-2 {
+        display: block;
+        gap: 0em;
+    }
+
+    .box-1 {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4em;
+        padding: 0.3em;
+    }
+
+    .grid {
+        display: flex;
+        flex-direction: column;
+        width: 97vw;
+        margin: auto;
+    }
 }

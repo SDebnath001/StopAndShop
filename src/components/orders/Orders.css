@@ -32,3 +32,57 @@
 .filter-input li {
     padding: 0.6em 0em;
 }
+
+@media (max-width: 1200px) {
+    .acc-tabs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .list-card-head {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .list-card {
+        width: 30em;
+        margin: auto;
+    }
+
+    .list-img-area img {
+        width: 25em;
+    }
+
+    .container-acc {
+        margin: 0em auto;
+        border: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .acc-tabs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .list-card-head {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .list-card {
+        width: 20em;
+        margin: auto;
+    }
+
+    .list-img-area img {
+        width: 18em;
+    }
+
+    .container-acc {
+        margin: 0em auto;
+        border: none;
+    }
+}

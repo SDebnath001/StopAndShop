@@ -31,7 +31,7 @@ const Watches = () => {
               </li>
             </ul>
           </div>
-          <div style={{ marginTop: "2em" }}>
+          <div className="sidebar-options">
             <h5>Quality</h5>
             <ul>
               <li>
