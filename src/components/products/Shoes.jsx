@@ -4,6 +4,7 @@ import Navbar2 from "../Navbar/Navbar2";
 import Categorybar from "../Navbar/Categorybar";
 import "./Products.css";
 import Cards from "../grids/Cards";
+import Sidebar from "./Sidebar";
 
 const Shoes = () => {
   const [products, setProducts] = useState([]);
@@ -22,19 +23,7 @@ const Shoes = () => {
       <Categorybar/>
       <div className="product-area">
         <div className="sidebar">
-          <div>
-            <h5>Brands</h5>
-            <ul>
-              <li><input type="checkbox" name="brand" id="" />&nbsp;Samsung</li>
-            </ul>
-          </div>
-          <div className="sidebar-options">
-            <h5>Quality</h5>
-            <ul>
-              <li><input type="checkbox" name="quality" id="" />&nbsp;Best quality</li>
-              <li><input type="checkbox" name="quality" id="" />&nbsp;Best quality</li>
-            </ul>
-          </div>
+          <Sidebar/>
         </div>
         <div className="product-card">
           {products.length === 0 ? <p>NO PRODUCTS FOUND</p> : products.map((item)=> { return <Cards key={item._id} product={item}/> })}

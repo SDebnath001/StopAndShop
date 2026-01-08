@@ -4,6 +4,7 @@ import "./Products.css";
 import { useEffect, useState } from "react";
 import { getProductsByCategory } from "../../apis/products";
 import Cards from "../grids/Cards";
+import Sidebar from "./Sidebar";
 
 const Watches = () => {
   const [products, setProducts] = useState([]);
@@ -22,28 +23,7 @@ const Watches = () => {
       <Categorybar />
       <div className="product-area">
         <div className="sidebar">
-          <div>
-            <h5>Brands</h5>
-            <ul>
-              <li>
-                <input type="checkbox" name="brand" id="" />
-                &nbsp;
-              </li>
-            </ul>
-          </div>
-          <div className="sidebar-options">
-            <h5>Quality</h5>
-            <ul>
-              <li>
-                <input type="checkbox" name="quality" id="" />
-                &nbsp;Best quality
-              </li>
-              <li>
-                <input type="checkbox" name="quality" id="" />
-                &nbsp;Best quality
-              </li>
-            </ul>
-          </div>
+          <Sidebar/>
         </div>
         <div className="product-card">
           {products.length === 0 ? <p>NO PRODUCTS FOUND</p> : products.map((item)=> { return <Cards key={item._id} product={item}/> })}
