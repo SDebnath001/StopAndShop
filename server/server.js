@@ -17,8 +17,6 @@ app.use(cors());
 app.use(express.json());
 //Connecting to mongoDB
 mongoose.connect(process.env.MONGO_URL, {
-  useNewUrlParser: true,
-  useUnifiedTopology: true,
 }).then(() => console.log("MongoDB Connected ✅")).catch(err => console.error("MongoDb Error", err));
 
 const productSchema = new mongoose.Schema({
